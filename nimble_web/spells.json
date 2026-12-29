@@ -1,0 +1,134 @@
+{
+  "fire": [
+    {
+      "name": "Flame Dart",
+      "description": "1 Action Range:10 Damage: 1d10. On crit: Smoldering. High Levels: +5 damage every 5 levels."
+    },
+    {
+      "name": "Heart's Fire",
+      "description": "1 Action Range: 4 Reaction: (1/round) Give an ally 1 action. Cast as a Reaction for 1 mana. High Levels: +2 Range every 5 levels."
+    },
+    {
+      "name": "Fire Step",
+      "description": "0 Actions Self Casting Time: 1 minute. Teleport to a fire source you can see."
+    },
+    {
+      "name": "Firebrand",
+      "description": "1 Action Touch a surface and secretly mark it with a symbol or brief message. Speaking a chosen command word while nearby reveals it."
+    },
+    {
+      "name": "Kindle",
+      "description": "1 Action Conjure a minor visual illusion. OR: Ignite a small, unheld item within Reach 6."
+    }
+  ],
+  "ice": [
+    {
+      "name": "Ice Lance",
+      "description": "1 Action Range: 12 Damage:1d6 cold/piercing, Slowed. High Levels: +3 damage every 5 levels."
+    },
+    {
+      "name": "Snowblind",
+      "description": "1 Action Reach: 1 Damage:1d6, Blind until the end of their next turn. High Levels: +3 damage every 5 levels."
+    },
+    {
+      "name": "Chillcraft",
+      "description": "1 Action Chill: Harmlessly freeze, thaw, or move a bath-sized amount of water near you. OR: Craft: Conjure a sheet of opaque, mirror-like, or transparent ice the size of a window or door."
+    },
+    {
+      "name": "Ice Disk",
+      "description": "0 Actions Casting Time: 1 minute. Conjure a floating disk of ice that follows you. It can carry moderately heavy weight for 1 hour or until you cast this spell again."
+    },
+    {
+      "name": "Wintry Scrying",
+      "description": "0 Actions Casting Time: 1 minute. Turn a small patch of water into a reflective icy mirror. Looking through it grants you vision of any desired location near this body of water for 10 minutes."
+    }
+  ],
+  "lightning": [
+    {
+      "name": "Overload",
+      "description": "1 Action Reach: 2 Area of Effect Damage:2d8. Castable only if charged, ending the condition. High Levels: +4 damage every 5 levels."
+    },
+    {
+      "name": "Zap",
+      "description": "1 Action Range: 8 Damage: 1d8+4. On miss: you take half the damage instead. High Levels: +6 damage every 5 levels."
+    },
+    {
+      "name": "Spark Buddy",
+      "description": "0 Actions Casting Time: 1 minute. Conjure a Tiny (squirrel-sized) helper for up to 1 hour. It can fetch Tiny objects, open unlocked doors, illuminate a small area, or deliver a harmless shock. If it takes damage or moves further than 6 spaces away from you, it dissipates into sparks."
+    },
+    {
+      "name": "Spark Step",
+      "description": "1 Action Self Reach: 4. Teleport to a metal object."
+    },
+    {
+      "name": "Tempest's Command",
+      "description": "1 Action Dispel a minor magical effect or temporarily suppress a stronger one (the more powerful an enchantment, the shorter the duration). OR: Your eyes glow and your voice is amplified to a thunder-like volume for 1 minute."
+    }
+  ],
+  "necrotic": [
+    {
+      "name": "Entice",
+      "description": "1 Action Range:12 Damage:1d12 (ignoring armor). Target moves Primary Die spaces closer to you and gains 1d12 damage on their next attack. 1/round. High Levels: You may add 1d12 every 5 levels."
+    },
+    {
+      "name": "Withering Touch",
+      "description": "1 Action Reach:1 Damage:1d12. On damage, target is considered undead for 1 round. High Levels: +6 damage every 5 levels."
+    },
+    {
+      "name": "False Face",
+      "description": "0 Actions Casting Time: 1 minute. Change your appearance to look like someone else for 10 minutes. Requires a piece of them."
+    },
+    {
+      "name": "Gravecraft",
+      "description": "0 Actions Gravemark: Magically soil a surface with blood, filth, or other disgusting things (1 Action). OR: Gravework: Shape/move a body-sized plot of earth (1 Minute)."
+    },
+    {
+      "name": "Thought Leech",
+      "description": "1 Action Reach:6 Read the surface thoughts of a creature. They can sense you doing this and may not like it."
+    }
+  ],
+  "radiant": [
+    {
+      "name": "Rebuke",
+      "description": "1 Action Reach:4 Damage:1d8 (ignoring armor). 2× damage against undead or cowardly (those Frightened or behind Cover). High Levels: +3 damage every 5 levels."
+    },
+    {
+      "name": "True Strike",
+      "description": "1 Action Reach:4 A target gains advantage (ignoring all sources of disadvantage) and +1 Reach on the next attack they make this encounter. High Levels: +1 Reach every 5 levels."
+    },
+    {
+      "name": "Beautify",
+      "description": "1 Action Clean stains or repair a small tear/break in a non-magical item, or conjure tiny beautiful things: flowers, butterflies, etc."
+    },
+    {
+      "name": "Bond of Peace",
+      "description": "1 Action Bond: Telepathically communicate simple thoughts or feelings with a friendly creature you can see. OR: Peace: Imbue your spoken words with calming magic, granting advantage on any check made to soothe anger or fear in creatures who can hear you."
+    },
+    {
+      "name": "Light",
+      "description": "1 Action Cause an item to brightly glow as a torch with radiant light for as long as you hold it."
+    }
+  ],
+  "wind": [
+    {
+      "name": "Breath of Life",
+      "description": "1 Action Range:6 Restore 1d4 HP to a Dying creature. If healed for 4+: they also regain 1 action. High Levels: +2 Range and healing every 5 levels."
+    },
+    {
+      "name": "Razor Wind",
+      "description": "1 Action Range:12Single Target+ Damage:2d4 slashing, with advantage OR include a 2nd creature adjacent to your target. High Levels: +3 damage every 5 levels."
+    },
+    {
+      "name": "Feather Fall",
+      "description": "1 Action Reach:6 Reaction: When a creature falls, cause them to gently float to the ground."
+    },
+    {
+      "name": "Helpful Gust",
+      "description": "1 Action Reach:6 Gently move a Tiny unheld item in any direction. OR: Generate an illusory scent."
+    },
+    {
+      "name": "Wind Whisper",
+      "description": "1 Action You whisper a message into the wind, and it will be secretly carried to a specified target anywhere wind could reach."
+    }
+  ]
+}

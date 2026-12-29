@@ -1,0 +1,159 @@
+{
+  "races": {
+    "stoatling": "Size: Small Whenever you make a single-target attack against a creature larger than you, roll 1 additional d6 for each size category it is larger. They do the same.",
+    "orc": "Size: Medium When you would drop to 0 HP, you may set your HP to LVL instead, 1/Safe Rest. +1 Might. You know Goblin if your INT is not negative (but you call it Orcish, of course).",
+    "turtlefolk": "Size Small/Medium +4 Armor, -2 speed.",
+    "goblin": "Size Small Move 2 spaces free after becoming target of attack or negative effect (after damage, ignoring difficult terrain)",
+    "gnome": "Size Small Can move 2 spaces for free after you become the target of an attack or negative effect (after damage, ignoring difficult terrain). You know Goblin if your INT is not negative.",
+    "birdfolk": "Size Small/Medium You have a fly Speed as long as you are wearing armor no heavier than Leather. Crits against you are Vicious (the attacker rolls 1 additional die). Forced movement moves you twice as far.",
+    "changling": "Size Medium +2 shifting skill points. You may take on the appearance of any ancestry. When you do, you may place your 2 shifting skill points into any 1 skill. 1/day.",
+    "human": "Size medium +1 to all skills and Initiative.",
+    "wyrdling": "Size Small Whenever you or a willing ally within Reach 6 casts a tiered spell, you may allow them to roll on the Chaos Table. 1/encounter.",
+    "fiendkin": "Size Medium 1 of your neutral saves is advantaged instead. You know Infernal if your INT is not negative.",
+    "dwarf": "Size Medium +2 max Hit Dice, +1 max Wounds, -1 Speed. You know Dwarvish if your INT is not negative.",
+    "beastfolk": "Size Medium When you move at least 4 spaces, you can push a creature in your path. Medium: 1 space; Small/Tiny: up to 2 spaces. 1/turn.",
+    "ratFolk": "Size Small Gain +2 armor if you moved on your last turn.",
+    "bunbun": " Size SmallBefore Interposing or after Defending (after damage), hop up to your Speed in any direction for free, 1/encounter.",
+    "halfling": "Size Small +1 to Stealth. If you fail a save, you can succeed instead, 1/Safe Rest.",
+    "elf": "Size Medium Advantage on Initiative, +1 Speed. You know Elvish if your INT is not negative.",
+    "planarbeing": "Size Medium Whenever you Defend, you can gain 1 Wound to temporarily phase out of the material plane and ignore the damage. -2 max Wounds.",
+    "dryad": "Size Small/Medium Whenever an enemy causes you one or more Wounds, you excrete soporific spores: all adjacent enemies are Dazed. You know Elvish if your INT is not negative.",
+    "kobold": "Size Small Force an enemy to reroll a non-critical attack against you, 1/encounter. +3 to Influence friendly characters. Advantage on skill checks related to dragons. You know Draconic if your INT is not negative.",
+    "half-giant": "Size Large Force an enemy to reroll a crit against you, 1/encounter. +2 Might. You know Dwarvish if your INT is not negative.",
+    "oozeling": "Size Small/Medium Increment your Hit Dice one step (d6 » d8 » d10 » d12 » d20); they always heal you for the maximum amount. Magical healing always heals you for the minimum amount.",
+    "crystalborn": "Size Medium When you Defend, gain KEY armor and deal KEY damage back to the attacker. 1/encounter.",
+    "celestial": "Size Medium Your disadvantaged save is Neutral instead. You know Celestial if your INT is not negative.",
+    "dragonborn": "Size Medium +1 Armor. When you attack: deal an additional LVL+KEY damage (ignoring armor) divided as you choose among any of your targets; recharges whenever you Safe Rest or gain a Wound. You know Draconic if your INT is not negative."
+  },
+  "classes": {
+    "berserker": {
+      "hit die": "1d12",
+      "starting hp": "20",
+      "key stats": "str and dex",
+      "saves": "+str -int",
+      "armor": "none",
+      "lvl 1 ability": "Rage(1/turn) Action: Roll a Fury Die (1d4) and set it aside. Add it to every STR attack you make. You can have a max of KEY Fury Dice; they are lost when your Rage ends. When you are attacked, you may expend 1 or more Fury Dice to reduce the damage taken by STR+DEX for each die spent.",
+      "Gear": "Battleaxe, Rations (meat), Rope (50 ft.)"
+    },
+    "commander": {
+      "hit die": "1d10",
+      "starting hp": "17",
+      "key stats": "str and int",
+      "saves": "+str -dex",
+      "armor": "mail, shield",
+      "lvl 1 ability": "Coordinated Strike!: Gain the Coordinated Strike! Commander's Order.(Coordinated Strike!(1/round) Free action: you and an ally within 6 spaces both immediately make a weapon attack or cast a cantrip for free. You can do this INT times/Safe Rest.)",
+      "Gear": "Hand Axe, Javelins (4), Rusty Mail"
+    },
+    "hunter": {
+      "hit die": "1d8",
+      "starting hp": "13",
+      "key stats": "dex and wil",
+      "saves": "+dex -int",
+      "armor": "leather",
+      "lvl 1 ability": "Hunter's Mark Action: A creature you can see is marked as your quarry for 1 day (or until you mark another creature). It can't be hidden from you, and your attacks against it gain your choice of advantage OR +LVL damage (choose before each attack). Forager: Gain advantage on skill checks to find food and water in the wild.",
+      "Gear": "Shortbow, Cheap Hides, Dagger, Hunting Trap"
+    },
+    "mage": {
+      "hit die": "1d6",
+      "starting hp": "10",
+      "key stats": "int and wil",
+      "saves": "+int -str",
+      "armor": "cloth",
+      "lvl 1 ability": "Elemental Spellcasting: You know Fire, Ice, and Lightning cantrips.",
+      "Gear": "Adventurer's Garb, Staff, Soap"
+    },
+    "oathsworn": {
+      "hit die": "1d10",
+      "starting hp": "17",
+      "key stats": "str and wil",
+      "saves": "+int -str",
+      "armor": "cloth, leather, mail, shield",
+      "lvl 1 ability": "Radiant Judgment: Whenever an enemy attacks you, if you have no Judgment Dice, roll your Judgment dice (2d6). On your next melee attack this encounter, if you hit, deal that much additional radiant damage. The dice are expended whether you hit or miss. Lay on Hands: Gain a magical pool of healing power equal to 5xLVL, recharges on a Safe Rest. Action: Touch a target and spend any amount of remaining healing power to restore that many HP.",
+      "Gear": "Mace, Rusty Mail, Wooden Buckler, Manacles"
+    },
+    "shadowmancer": {
+      "hit die": "1d8",
+      "starting hp": "13",
+      "key stats": "int and dex",
+      "saves": "+int -wil",
+      "armor": "cloth",
+      "lvl 1 ability": "Shadow Blast: (Necrotic cantrip) Action: (1/turn) Range: 8. Damage: 1d12+KEY. High Levels: +1d12 damage every 5 levels. Summon Shadows: (Necrotic cantrip) Action: Summon a shadow minion within Reach 1 (max of INT or LVL minions). Action: (1/turn) Command ALL of your minions to move 6 then attack (Reach 1, 1d12 each). High Levels: +1 Reach every 5 levels.",
+      "Gear": "Adventurer's Garb, Sickle, Shovel"
+    },
+    "sheperd": {
+      "hit die": "1d10",
+      "starting hp": "17",
+      "key stats": "wil and str",
+      "saves": "+wil -dex",
+      "armor": "mail, shield",
+      "lvl 1 ability": "Keeper of Life & Death You know Radiant and Necrotic cantrips. Searing Light (WIL times/Safe Rest) Action: Heal or Inflict grievous injuries: Heal WIL d8 HP to a Dying creature within Reach 6, OR Inflict WIL d8 radiant damage to an undead or Bloodied enemy within Reach 6.",
+      "Gear": "Rusty Mail, Mace, Wooden Buckler, Bell"
+    },
+    "songweaver": {
+      "hit die": "1d8",
+      "starting hp": "13",
+      "key stats": "wil and int",
+      "saves": "+wil -str",
+      "armor": "cloth, leather",
+      "lvl 1 ability": "Wind Spellcasting: You know cantrips from the Wind school and 1 other school of your choice. You also know the cantrip Vicious Mockery: (Wind cantrip) Action: Range: 12. Damage: 1d4+INT psychic (ignoring armor). On hit: the target is Taunted during their next turn. High Levels: +2 damage every 5 levels. Songweaver's Inspiration: (2xWIL times/Safe Rest) Free Reaction: Allow an ally to reroll a single die related to an attack or save (must keep either result).",
+      "Gear": "Adventurer's Garb, Instrument, Dagger, Mirror"
+    },
+    "stormshifter": {
+      "hit die": "1d8",
+      "starting hp": "13",
+      "key stats": "wil and dex",
+      "saves": "+wil -str",
+      "armor": "cloth, leather",
+      "lvl 1 ability": "Master of Storms: You know cantrips from the Lightning and Wind schools. Beastshift: Action: You can transform into a harmless beast (squirrel, pigeon, etc.). While transformed, you can speak with animals. This form lasts until you drop to 0 HP, cast a spell, or if you end it on your turn for free. You have DEX Beastshift charges; they reset on a Safe Rest.",
+      "Gear": "Cheap Hides, Staff, Strange Plant"
+    },
+    "the cheat": {
+      "hit die": "1d6",
+      "starting hp": "10",
+      "key stats": "dex and int",
+      "saves": "+dex -wil",
+      "armor": "leather",
+      "lvl 1 ability": "Sneak Attack: (1/turn) When you crit, deal +1d6 damage. Vicious Opportunist: (1/turn) When you hit a Distracted target with a melee attack, you may change the Primary Die roll to whatever you like (changing it to the max value counts as a crit). A target is Distracted if it is adjacent to or Taunted by an ally, or if it cannot see you..",
+      "Gear": "2 Daggers, Sling, Cheap Hides, Chalk"
+    },
+    "zephyr": {
+      "hit die": "1d8",
+      "starting hp": "13",
+      "key stats": "dex and str",
+      "saves": "+dex -int",
+      "armor": "none",
+      "lvl 1 ability": "Iron Defense: Your armor equals DEX+STR as long as you are unarmored. Swift Fists: Your unarmed strikes are not subject to disadvantage imposed by Rushed Attacks, and their damage is 1d4+STR.",
+      "Gear": "Staff, Traveling Robes & Sandals"
+    }
+  },
+  "backgrounds": {
+    "taste for the finer things": "Advantage on Influence checks with the upper class.",
+    "(secretly) undead": "You are immune to disease and do not need to eat, drink, or breathe. Children, animals, and Celestials are uneasy in your presence; many will be horrified to discover your true nature.",
+    "wily underdog": "(requires 0 or negative str) Reroll a failed str-related roll and use another stat instead, 1/day.",
+    "academy dropout": "Learn any 1 Utility Spell.",
+    "wild one": "+1 Naturecraft. While Field Resting, roll your Hit Dice with advantage while in the wild.",
+    "survivalist": "You never run out of your own personal rations. Advantage against poison saves. +1 max Hit Die.",
+    "accidental acrobat": "(requires 0 or negative dex) Reroll a failed dex-related roll you may roll it again. If you still fail, the consequences are BAD.",
+    "history buff": "Advantage on all Lore checks related to knowledge about items, facts, or events that happened more than 100 years ago.",
+    "home at sea": "Recover twice as many Wounds and HP while resting on a ship or near water. Advantage on water-related skill checks.",
+    "back out of retirement": "You've forgotten more than most adventurers these days know! Talk with your GM, what made you come out of retirement? Let's see if I remember how to do this: You may gain 1 Wound to use an ability or cast a spell as if you were 1 level higher. These old bones: Your age has long since started to show. -1 max Wounds.",
+    "tradesman": "Choose a profession (Baker/Cook, Smith, Stonemason, Weaver, Leatherworker, etc.). Checks you make related to that profession are made with advantage. You also retain special knowledge related to your profession.",
+    "so dumb I'm smart sometimes": "(requires 0 or negative int) Reroll an INT-related skill check, 1/day. Reroll a failed INT save with advantage, 1/Safe Rest.",
+    "haunted past": "Advantage against fear.  Advantage on checks to know or obtain gossip for events that will soon happen or have happened less than 1 year ago.",
+    "bumblewise": "(requires 0 or negative wil) A result of 1 or less on any WIL-related roll counts as a natural 20.",
+    "acrobat": "Half damage from falling and forced movement.",
+    "fey touched": "You take half damage from all magical effects, double from weapons made of metal.",
+    "made a bad choice": "Start with 500 or 1000 extra gold, or an uncommon/rare magical item.  Gain an equally powerful curse or enemy who wants it back. If you choose this background, your GM may allow you to choose another.",
+    "(former) con artist": "You can forge most documents or mimic voices flawlessly. You have a criminal contact in most major cities. However, your reputation often precedes you—until you prove yourself to be trustworthy.",
+    "at home underground": "You can dig twice as fast as others. Safe resting locations underground always count as Lavish lodging for you. You struggle to rest (INT save) while it's raining. 'Water… from the SKY?!'",
+    "what? i've been around": "1/per location (or at the GM's discretion). You happen to know JUST the person who has the information you're looking for, or could get you out of a jam, and… Roll 1d20: 1-5. They want you DEAD. 6-12. You owe them money. 3-19. They can be convinced to help you.. 20. They are your biggest fan/are madly in love with you.",
+    "devoted protector": "Choose 1 ally in your party. You can survive +3 max Wounds as long as they are nearby. Whenever they take a Wound, you do too.",
+    "fearless": "You are immune to the Frightened condition. +1 Initiative. -1 Armor.",
+    "raised by goblins": "You speak Goblin natively. You automatically notice and can avoid crudely-made traps and have advantage to notice and disarm more sophisticated traps."
+  },
+  "stats": {
+    "standard": "+2, +2, 0, -1",
+    "balanced": "+2, +1, +1, 0",
+    "min-max": "+3, +1, -1, -1"
+  }
+}
